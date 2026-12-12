@@ -93,9 +93,11 @@ when a run starts and ends: whether it was a normal run or the daily
 festival, how many runs you had played, and at the end the length
 reached, seconds played, whether you used a second wind and what ended
 the run. Firebase also records a few basic events it collects by default
-(first open, app updates, session length and in-app purchases) and your
-phone's model, operating system version, app version, country (from your
-IP address) and a random app-instance identifier.
+(first open, app updates or cleared data, session length, in-app
+purchases, that an ad was requested, shown or tapped, and the choices you
+made in the consent message) and your phone's model, operating system
+version, app version, country (from your IP address) and a random
+app-instance identifier.
 
 * It does **not** use your advertising identifier (IDFA / Advertising ID),
   your name, email or sign-in account.

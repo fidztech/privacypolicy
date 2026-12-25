@@ -14,6 +14,8 @@ Fidz Technologies (Fidz Studios), Singapore. Contact: ask@fidztech.com.
 * The app shows ads from Google AdMob. Ads may use your device's
   advertising identifier, but only with your permission where the law or
   your phone asks for it.
+* The app counts which gardens are started, solved or left, without your
+  name, and you can turn that off in Settings → Share play statistics.
 * Purchases are handled by the App Store or Google Play. We never see your
   card or bank details.
 * If you sign in, your game progress is saved to your account so you can
@@ -84,7 +86,25 @@ receives your app version, your phone's platform (Android or iOS), its
 language, country and time zone settings, a random installation identifier created by Firebase, and your IP
 address. This is not used for ads and is not linked to your sign-in account.
 
-### 6. Game Center (iPhone) and Google Play Games (Android)
+### 6. Play statistics (Google Firebase Analytics)
+To tune the difficulty, the app sends Google Firebase Analytics a short note
+when you start, solve or leave a garden: which garden, whether it was the
+first garden or a daily garden, how many hints, checks and undos you used,
+how many seconds you played, and how many nests were left. Firebase also
+records a few basic events it collects by default (first open, app updates or
+cleared data, session length, in-app purchases, that an ad was requested,
+shown or tapped, and the choices you made in the consent message) and your
+phone's model, operating system version, app version, country (from your IP
+address) and a random app-instance identifier.
+
+* It does **not** use your advertising identifier (IDFA / Advertising ID),
+  your name, email or sign-in account.
+* It is not used for ads and is not shared with advertisers.
+* You can turn it off at any time in Settings → **Share play statistics**.
+  Nothing more is sent after that.
+* Google keeps this data for 2 months, then deletes it.
+
+### 7. Game Center (iPhone) and Google Play Games (Android)
 If your iPhone is signed in to Apple's Game Center, or your Android phone is
 signed in to Google Play Games, the app tells that service which badges you
 have earned, so they appear as achievements there, and how many gardens you
@@ -95,15 +115,15 @@ their own privacy policies. We do not receive your Game Center or Play Games
 name, friends or other details from those services. If you are not signed in,
 nothing is sent.
 
-### 7. Rating and sharing
+### 8. Rating and sharing
 The app may ask Apple or Google to show their own "rate this app" window;
 your rating goes to them, not to the app. If you tap Share, your phone's own
 share sheet opens with a line about the game and a link. You choose whether
 and to whom it is sent, and we do not learn about it.
 
-### 8. What we do not do
+### 9. What we do not do
 * We do not sell your personal information.
-* We do not use your information for anything other than running
+* We do not use your information for anything other than running and tuning
   the game, showing ads as described above and keeping your progress.
 
 ## Keeping and deleting your information
@@ -114,6 +134,7 @@ and to whom it is sent, and we do not learn about it.
   away. You can also email ask@fidztech.com and we will delete it within 30
   days.
 * **Ad data:** held by Google under its own policies.
+* **Play statistics:** deleted by Google after 2 months.
 * **Leaderboard scores:** held by Apple (Game Center) or Google (Play
   Games); you can manage them in their settings.
 
